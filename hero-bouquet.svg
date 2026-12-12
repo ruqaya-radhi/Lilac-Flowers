@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520" role="img" aria-labelledby="t d">
+<title id="t">باقة زهور وردية</title><desc id="d">رسم توضيحي لباقة زهور وردية وبيضاء داخل ورق تغليف فاتح.</desc>
+<defs><linearGradient id="wrap" x2="1" y2="1"><stop stop-color="#f4cbd7"/><stop offset="1" stop-color="#fff2ed"/></linearGradient><linearGradient id="petal" x2="1" y2="1"><stop stop-color="#f6a9c0"/><stop offset="1" stop-color="#c85e83"/></linearGradient></defs>
+<ellipse cx="310" cy="460" rx="190" ry="24" fill="#d9b9c4" opacity=".35"/>
+<path d="M145 205 Q310 260 475 205 L390 475 Q310 505 230 475Z" fill="url(#wrap)" stroke="#e8bdca" stroke-width="4"/>
+<path d="M230 260 L310 475 L390 260" fill="#fff8f5" opacity=".7"/>
+<path d="M270 270 Q300 365 310 475 M350 270 Q320 365 310 475" fill="none" stroke="#dba9b9" stroke-width="3"/>
+<g stroke="#628b69" stroke-width="8" fill="none" stroke-linecap="round"><path d="M310 300 Q270 190 205 125"/><path d="M310 300 Q310 170 310 90"/><path d="M310 300 Q365 185 430 130"/><path d="M310 300 Q230 220 135 205"/><path d="M310 300 Q400 225 500 205"/></g>
+<g fill="#7ca17c"><ellipse cx="230" cy="220" rx="38" ry="15" transform="rotate(30 230 220)"/><ellipse cx="390" cy="220" rx="38" ry="15" transform="rotate(-30 390 220)"/><ellipse cx="270" cy="180" rx="34" ry="14" transform="rotate(20 270 180)"/><ellipse cx="355" cy="170" rx="34" ry="14" transform="rotate(-25 355 170)"/></g>
+<g transform="translate(205 125)"><circle r="40" fill="url(#petal)"/><g fill="#f9c5d4"><ellipse cy="-24" rx="14" ry="25"/><ellipse cy="24" rx="14" ry="25"/><ellipse cx="-24" rx="25" ry="14"/><ellipse cx="24" rx="25" ry="14"/></g><circle r="13" fill="#d88a42"/></g>
+<g transform="translate(310 90)"><circle r="43" fill="#e987a8"/><g fill="#f8b7ca"><ellipse cy="-25" rx="15" ry="26"/><ellipse cy="25" rx="15" ry="26"/><ellipse cx="-25" rx="26" ry="15"/><ellipse cx="25" rx="26" ry="15"/></g><circle r="13" fill="#e5a44d"/></g>
+<g transform="translate(430 130)"><circle r="39" fill="#fff"/><g fill="#f8dfe7"><ellipse cy="-23" rx="14" ry="24"/><ellipse cy="23" rx="14" ry="24"/><ellipse cx="-23" rx="24" ry="14"/><ellipse cx="23" rx="24" ry="14"/></g><circle r="12" fill="#e4ad61"/></g>
+<g transform="translate(135 205)"><circle r="31" fill="#eaa0b8"/><g fill="#f7c5d4"><ellipse cy="-18" rx="11" ry="19"/><ellipse cy="18" rx="11" ry="19"/><ellipse cx="-18" rx="19" ry="11"/><ellipse cx="18" rx="19" ry="11"/></g><circle r="9" fill="#dfa24d"/></g>
+<g transform="translate(500 205)"><circle r="31" fill="#d97898"/><g fill="#f2b0c3"><ellipse cy="-18" rx="11" ry="19"/><ellipse cy="18" rx="11" ry="19"/><ellipse cx="-18" rx="19" ry="11"/><ellipse cx="18" rx="19" ry="11"/></g><circle r="9" fill="#dfa24d"/></g>
+<path d="M275 355 Q310 390 345 355 Q330 420 310 420 Q290 420 275 355" fill="#bd718a"/><path d="M310 395 Q250 370 255 420 Q285 435 310 405 Q335 435 365 420 Q370 370 310 395" fill="#d98da6"/>
+</svg>

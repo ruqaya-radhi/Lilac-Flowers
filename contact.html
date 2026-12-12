@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصل مع ليلك للزهور في الحلة، بابل.">
+  <title>اتصل بنا | ليلك للزهور</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ليلك للزهور - الصفحة الرئيسية"><span class="brand-mark" aria-hidden="true">✿</span><span>ليلك <small>للزهور</small></span></a>
+      <button class="menu-toggle" type="button" aria-label="فتح قائمة التنقل" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a class="active" href="contact.html">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container"><p class="eyebrow">نحن هنا لمساعدتك</p><h1>خلّينا نتواصل</h1><p>للاستفسار عن الورد والتنسيقات، استخدمي معلومات الاتصال أدناه.</p></div>
+    </section>
+    <section class="section container contact-layout">
+      <div class="contact-info">
+        <p class="eyebrow">معلومات المحل</p><h2>يسعدنا تواصلك</h2>
+        <div class="contact-item"><span class="contact-icon">⌖</span><div><strong>العنوان</strong><p>شارع 40، مجاور ماكسي مول، الحلة، بابل، العراق</p></div></div>
+        <div class="contact-item"><span class="contact-icon">☎</span><div><strong>رقم الهاتف</strong><p dir="ltr">0780 120 0140</p></div></div>
+        <a class="btn btn-primary whatsapp-link" href="https://wa.me/9647801200140" target="_blank" rel="noopener">التواصل عبر واتساب</a>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <h2>أرسلي استفسارك</h2>
+        <p>املئي الحقول وسنجهز رسالة لكِ لفتحها في واتساب.</p>
+        <div class="form-group"><label for="fullName">الاسم</label><input id="fullName" name="fullName" type="text" placeholder="اكتبي اسمك" required></div>
+        <div class="form-group"><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" placeholder="name@example.com" required></div>
+        <div class="form-group"><label for="subject">موضوع الرسالة</label><input id="subject" name="subject" type="text" placeholder="مثلاً: استفسار عن باقة ورد" required></div>
+        <div class="form-group"><label for="message">الرسالة</label><textarea id="message" name="message" rows="5" placeholder="اكتبي تفاصيل استفسارك..." required></textarea></div>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        <button class="btn btn-primary" type="submit">تحققي وافتحي واتساب</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">✿</span><span>ليلك <small>للزهور</small></span></a>
+    <p>شارع 40، مجاور ماكسي مول – الحلة، بابل</p><p>© 2026 ليلك للزهور — مشروع تصميم صفحات الويب</p>
+  </div></footer>
+</body>
+</html>
